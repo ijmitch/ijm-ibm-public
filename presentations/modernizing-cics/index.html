@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Reveal.js Presentation (Markdown)</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/dist/reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/dist/theme/black.css">
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/plugin/highlight/monokai.css">
+    <!-- Menu plugin CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js-menu@2.1.0/menu.css">
+    <!-- IBM Plex Fonts (Carbon Design System) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Carbon Design System Theme -->
+    <link rel="stylesheet" href="../../css/carbon-theme.css">
+</head>
+<body>
+    <div class="reveal">
+        <!-- IBM Logo -->
+        <div class="ibm-logo">
+            <img src="../../images/IBM_logo®_pos_blue60_RGB.png" alt="IBM Logo">
+        </div>
+        
+        <div class="slides">
+            <!-- Slides are loaded from slides.md -->
+            <section data-markdown="slides.md"
+                     data-separator="^\n---\n$"
+                     data-separator-vertical="^\n--\n$"
+                     data-separator-notes="^Note:"
+                     data-charset="utf-8">
+            </section>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <span class="footer-left">Authored in Markdown, Build by RevealJS, Served from GitHub</span>
+            <span class="footer-center">&copy; IBM Corporation 2026</span>
+            <span class="footer-right">ianj_mitchell@uk.ibm.com (with help from IBM Bob)</span>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/plugin/markdown/markdown.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/plugin/zoom/zoom.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/plugin/math/math.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js-menu@2.1.0/menu.js"></script>
+    <script>
+        // Initialize Reveal.js
+        Reveal.initialize({
+            hash: true,
+            controls: true,
+            progress: true,
+            center: true,
+            transition: 'fade', // none/fade/slide/convex/concave/zoom
+            slideNumber: true,
+            
+            // PDF export configuration
+            pdfMaxPagesPerSlide: 1,
+            pdfSeparateFragments: false,
+            
+            // Menu plugin configuration
+            menu: {
+                side: 'left',
+                width: 'normal',
+                numbers: 'all',
+                titleSelector: 'h1, h2, h3, h4, h5, h6',
+                useTextContentForMissingTitles: false,
+                hideMissingTitles: false,
+                markers: true,
+                custom: false,
+                themes: false,
+                themesPath: 'dist/theme/',
+                transitions: false,
+                openButton: true,
+                openSlideNumber: true,
+                keyboard: true,
+                sticky: false,
+                autoOpen: true,
+                delayInit: false,
+                openOnInit: false,
+                loadIcons: true
+            },
+            
+            // Learn about plugins: https://revealjs.com/plugins/
+            plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealZoom, RevealMath.KaTeX, RevealMenu ]
+        });
+    </script>
+</body>
+</html>

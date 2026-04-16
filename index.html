@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reveal.js Presentations by Bob</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Carbon Design System Theme -->
+    <link rel="stylesheet" href="css/carbon-theme.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'IBM Plex Sans', sans-serif;
+            background-color: var(--carbon-gray-100);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            color: var(--carbon-gray-10);
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            font-weight: 300;
+            margin-bottom: 0.5rem;
+            color: var(--carbon-white);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+            color: var(--carbon-gray-30);
+        }
+        
+        .presentations {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .presentation-card {
+            background: var(--carbon-gray-90);
+            border-radius: 2px;
+            padding: 2rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+            color: var(--carbon-gray-10);
+            border-left: 4px solid var(--carbon-blue-60);
+        }
+        
+        .presentation-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            border-left-color: var(--carbon-cyan-50);
+        }
+        
+        .presentation-card h2 {
+            color: var(--carbon-white);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            font-weight: 400;
+        }
+        
+        .presentation-card p {
+            color: var(--carbon-gray-30);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        
+        .presentation-card .links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .presentation-card a {
+            display: inline-block;
+            padding: 0.6rem 1.2rem;
+            background: var(--carbon-blue-60);
+            color: var(--carbon-white);
+            text-decoration: none;
+            border-radius: 0;
+            font-weight: 400;
+            transition: background 0.15s ease;
+        }
+        
+        .presentation-card a:hover {
+            background: var(--carbon-blue-70);
+        }
+        
+        .presentation-card a.secondary {
+            background: var(--carbon-gray-80);
+        }
+        
+        .presentation-card a.secondary:hover {
+            background: var(--carbon-gray-70);
+        }
+        
+        footer {
+            text-align: center;
+            opacity: 0.8;
+            font-size: 0.9rem;
+            color: var(--carbon-gray-40);
+        }
+        
+        footer a {
+            color: var(--carbon-blue-60);
+            text-decoration: none;
+        }
+        
+        footer a:hover {
+            color: var(--carbon-cyan-50);
+            text-decoration: underline;
+        }
+        
+        .add-presentation {
+            background: var(--carbon-gray-90);
+            border: 2px dashed var(--carbon-gray-70);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            border-radius: 2px;
+        }
+        
+        .add-presentation:hover {
+            background: var(--carbon-gray-80);
+            border-color: var(--carbon-blue-60);
+        }
+        
+        .add-presentation span {
+            font-size: 3rem;
+            opacity: 0.5;
+            color: var(--carbon-gray-50);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Ian's Presentations</h1>
+            <p class="subtitle">Built with Reveal.js • Hosted on GitHub Pages</p>
+        </header>
+        
+        <div class="presentations">
+            <div class="presentation-card">
+                <h2>Modernizing CICS</h2>
+                <p>What do we mean by "Modernizing CICS"? A comprehensive look at tools, software assets, practices, and culture.</p>
+                <div class="links">
+                    <a href="presentations/modernizing-cics/index.html">View Presentation</a>
+                    <a href="presentations/modernizing-cics/modernizing-cics-standalone.html" class="secondary">Standalone</a>
+                </div>
+            </div>
+            
+            <div class="presentation-card add-presentation">
+                <span>➕</span>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Built with ❤️ using <a href="https://revealjs.com/" target="_blank">Reveal.js</a></p>
+            <p>&copy; IBM Corporation 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
